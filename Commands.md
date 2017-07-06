@@ -5,10 +5,7 @@
  - `<arg=value>` - Default or suggested value
 
 ---
-### **QuartzDefenders Commands** [`▲`](#command-syntax)
- (Game setup, options)
 
----
 #### `/quartzdefenders`
 **Alias**: `/qd`
 #### `/qd help `    
