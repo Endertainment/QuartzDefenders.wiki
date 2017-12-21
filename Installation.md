@@ -4,4 +4,4 @@ To install QuartzDefenders, use this steps:
 + Restart server.
 + Setup config as you want.
 
-See Setup game for games setup tutorial.
+See [Setup game](https://github.com/Endertainment/QuartzDefenders/wiki/Setup-game) for games setup tutorial.
