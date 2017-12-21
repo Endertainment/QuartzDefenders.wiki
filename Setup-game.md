@@ -10,7 +10,14 @@ Games:
       x: 0
       y: 64
       z: 0
-    balance_type: DEFAULT_BALANCE #balance type
+
+    ###Balance type
+    #Valid types:
+    #NO_BALANCE
+    #DEFAULT_BALANCE 
+    #TEAM_KD_BALANCE
+
+    balance_type: DEFAULT_BALANCE
     difficulty: HARD #vanilla difficulty of world
     autostart: false #autostart if enough players
     min_players: 1 #minimum players count to start game
